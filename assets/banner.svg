@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bg-grad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.6" opacity="0.35">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Background Animated Edge Flow Lines & Nodes (behind text) -->
+  <g opacity="0.55">
+    <path d="M -50 230 Q 300 180 600 230 T 1250 210" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-200" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M -50 80 Q 350 130 700 70 T 1250 90" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="8 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="200" dur="10s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Floating Edge Nodes -->
+    <circle cx="140" cy="75" r="5" fill="#38bdf8">
+      <animate attributeName="cy" values="75;65;75" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="225" r="6" fill="#c084fc">
+      <animate attributeName="cy" values="225;235;225" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="65" r="4" fill="#818cf8">
+      <animate attributeName="cx" values="960;980;960" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="230" cy="235" r="4" fill="#38bdf8">
+      <animate attributeName="cx" values="230;210;230" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Animated Corner Pills (kept away from center title/subtitle) -->
+  <g opacity="0.85">
+    <rect x="48" y="36" width="110" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animate attributeName="y" values="36;32;36" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="103" y="53" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600" fill="#38bdf8" text-anchor="middle">EDGE CDN
+      <animate attributeName="y" values="53;49;53" dur="4s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="1042" y="36" width="110" height="26" rx="13" fill="#1e293b" stroke="#c084fc" stroke-width="1">
+      <animate attributeName="y" values="36;40;36" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1097" y="53" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="600" fill="#c084fc" text-anchor="middle">GIT PREVIEWS
+      <animate attributeName="y" values="53;57;53" dur="4.5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, never occluded) -->
+  <g filter="url(#glow)">
+    <text x="600" y="138" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">
+      Awesome JAMstack &amp; Static Web Hosting
+    </text>
+  </g>
+  <rect x="420" y="156" width="360" height="3" rx="1.5" fill="url(#accent-grad)"/>
+  <text x="600" y="192" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1" text-anchor="middle">
+    Curated SaaS Platforms, Self-Hosted PaaS, Edge Runtimes &amp; Static Site Generators
+  </text>
+</svg>
