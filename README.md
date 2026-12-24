@@ -69,37 +69,37 @@ The global static web hosting and JAMstack ecosystem is estimated at **$12B–$1
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Next.js (`vercel/next.js`)](https://github.com/vercel/next.js)** <a href="https://github.com/vercel/next.js/stargazers"><img src="https://img.shields.io/github/stars/vercel/next.js?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Next.js (`vercel/next.js`)](https://github.com/vercel/next.js)** <a href="https://github.com/vercel/next.js/stargazers"><img src="https://img.shields.io/github/stars/vercel/next.js?style=social&color=white" alt="GitHub_Stars" /></a>  
   MIT-licensed React framework supporting static site generation (SSG), incremental static regeneration (ISR), and hybrid edge/SSR deployments.
 
-- **[Hugo (`gohugoio/hugo`)](https://github.com/gohugoio/hugo)** <a href="https://github.com/gohugoio/hugo/stargazers"><img src="https://img.shields.io/github/stars/gohugoio/hugo?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Hugo (`gohugoio/hugo`)](https://github.com/gohugoio/hugo)** <a href="https://github.com/gohugoio/hugo/stargazers"><img src="https://img.shields.io/github/stars/gohugoio/hugo?style=social&color=white" alt="GitHub_Stars" /></a>  
   Apache-2.0 ultra-fast static site generator written in Go, capable of building thousands of pages in milliseconds.
 
-- **[Caddy (`caddyserver/caddy`)](https://github.com/caddyserver/caddy)** <a href="https://github.com/caddyserver/caddy/stargazers"><img src="https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Caddy (`caddyserver/caddy`)](https://github.com/caddyserver/caddy)** <a href="https://github.com/caddyserver/caddy/stargazers"><img src="https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white" alt="GitHub_Stars" /></a>  
   Apache-2.0 modern Go web server and static file host featuring automatic HTTPS/TLS certificates, HTTP/3, Markdown rendering, and clean SPA routing fallbacks.
 
-- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** <a href="https://github.com/coollabsio/coolify/stargazers"><img src="https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** <a href="https://github.com/coollabsio/coolify/stargazers"><img src="https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white" alt="GitHub_Stars" /></a>  
   Apache-2.0 self-hostable Heroku/Netlify/Vercel alternative automating Git push deployments, pull-request preview environments, static sites, and Let's Encrypt SSL on any VPS.
 
-- **[Astro (`withastro/astro`)](https://github.com/withastro/astro)** <a href="https://github.com/withastro/astro/stargazers"><img src="https://img.shields.io/github/stars/withastro/astro?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Astro (`withastro/astro`)](https://github.com/withastro/astro)** <a href="https://github.com/withastro/astro/stargazers"><img src="https://img.shields.io/github/stars/withastro/astro?style=social&color=white" alt="GitHub_Stars" /></a>  
   MIT-licensed web framework for content-driven websites featuring zero-JS-by-default islands architecture and seamless static/SSR adapters.
 
-- **[Dokploy (`Dokploy/dokploy`)](https://github.com/Dokploy/dokploy)** <a href="https://github.com/Dokploy/dokploy/stargazers"><img src="https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Dokploy (`Dokploy/dokploy`)](https://github.com/Dokploy/dokploy)** <a href="https://github.com/Dokploy/dokploy/stargazers"><img src="https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white" alt="GitHub_Stars" /></a>  
   Apache-2.0 open-source PaaS built on Docker and Traefik enabling effortless deployment of static sites, Nixpacks builds, full-stack apps, and databases.
 
-- **[NGINX (`nginx/nginx`)](https://github.com/nginx/nginx)** <a href="https://github.com/nginx/nginx/stargazers"><img src="https://img.shields.io/github/stars/nginx/nginx?style=social&color=white" alt="GitHub stars" /></a>  
+- **[NGINX (`nginx/nginx`)](https://github.com/nginx/nginx)** <a href="https://github.com/nginx/nginx/stargazers"><img src="https://img.shields.io/github/stars/nginx/nginx?style=social&color=white" alt="GitHub_Stars" /></a>  
   BSD-2-Clause industry-standard high-concurrency web server and static asset cache powering self-hosted JAMstack deployments worldwide.
 
-- **[Dokku (`dokku/dokku`)](https://github.com/dokku/dokku)** <a href="https://github.com/dokku/dokku/stargazers"><img src="https://img.shields.io/github/stars/dokku/dokku?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Dokku (`dokku/dokku`)](https://github.com/dokku/dokku)** <a href="https://github.com/dokku/dokku/stargazers"><img src="https://img.shields.io/github/stars/dokku/dokku?style=social&color=white" alt="GitHub_Stars" /></a>  
   MIT-licensed Docker-powered mini-Heroku PaaS supporting `git push` static and full-stack deployments, zero-downtime checks, and automated TLS certificates.
 
-- **[CapRover (`caprover/caprover`)](https://github.com/caprover/caprover)** <a href="https://github.com/caprover/caprover/stargazers"><img src="https://img.shields.io/github/stars/caprover/caprover?style=social&color=white" alt="GitHub stars" /></a>  
+- **[CapRover (`caprover/caprover`)](https://github.com/caprover/caprover)** <a href="https://github.com/caprover/caprover/stargazers"><img src="https://img.shields.io/github/stars/caprover/caprover?style=social&color=white" alt="GitHub_Stars" /></a>  
   Apache-2.0 scalable PaaS for static sites and web apps featuring a web GUI, CLI, NGINX reverse proxy, Docker Swarm clustering, and one-click app templates.
 
-- **[Cloudflare workerd (`cloudflare/workerd`)](https://github.com/cloudflare/workerd)** <a href="https://github.com/cloudflare/workerd/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Cloudflare workerd (`cloudflare/workerd`)](https://github.com/cloudflare/workerd)** <a href="https://github.com/cloudflare/workerd/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white" alt="GitHub_Stars" /></a>  
   Apache-2.0 open-source JavaScript/Wasm runtime powering Cloudflare Workers and Pages Functions, enabling local and self-hosted edge compute execution.
 
-- **[Static Web Server (`static-web-server/static-web-server`)](https://github.com/static-web-server/static-web-server)** <a href="https://github.com/static-web-server/static-web-server/stargazers"><img src="https://img.shields.io/github/stars/static-web-server/static-web-server?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Static Web Server (`static-web-server/static-web-server`)](https://github.com/static-web-server/static-web-server)** <a href="https://github.com/static-web-server/static-web-server/stargazers"><img src="https://img.shields.io/github/stars/static-web-server/static-web-server?style=social&color=white" alt="GitHub_Stars" /></a>  
   MIT/Apache-2.0 blazingly fast, tiny (~2 MB) asynchronous Rust web server purpose-built for serving static assets and SPAs with Brotli/Zstd compression and HTTP/2.
 
 
@@ -208,3 +208,12 @@ Thank you for exploring **Awesome-Jamstack-Static-Web-Hosting**! 🙏 If you fou
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - JAMstack and static web hosting platforms serving public or authenticated applications must enforce HTTPS/TLS 1.3, Content Security Policy (CSP) headers, Subresource Integrity (SRI) for third-party scripts, and DDoS rate limiting.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Jamstack-Static-Web-Hosting&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Jamstack-Static-Web-Hosting_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Jamstack-Static-Web-Hosting_growth.svg">
+  </picture>
+</a>
